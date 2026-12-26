@@ -4,7 +4,7 @@
   "preSeason": true,
   "finale": false,
   "gamesPlayed": 0,
-  "lastUpdated": "2026-12-26T05:58:07.488073+00:00",
+  "lastUpdated": "2026-12-26T13:12:29.448440+00:00",
   "standings": [
     {
       "position": 1,
@@ -52,17 +52,28 @@
     },
     {
       "position": 5,
+      "team": "Aston Villa FC",
+      "played": 0,
+      "won": 7,
+      "drawn": 7,
+      "lost": 3,
+      "points": 28,
+      "goalDifference": 8,
+      "crest": "https://crests.football-data.org/58.png"
+    },
+    {
+      "position": 6,
       "team": "Leeds United FC",
       "played": 0,
       "won": 7,
       "drawn": 6,
-      "lost": 3,
+      "lost": 4,
       "points": 27,
-      "goalDifference": 10,
+      "goalDifference": 8,
       "crest": "https://crests.football-data.org/341.png"
     },
     {
-      "position": 6,
+      "position": 7,
       "team": "Brentford FC",
       "played": 0,
       "won": 6,
@@ -71,17 +82,6 @@
       "points": 25,
       "goalDifference": 12,
       "crest": "https://crests.football-data.org/402.png"
-    },
-    {
-      "position": 7,
-      "team": "Aston Villa FC",
-      "played": 0,
-      "won": 6,
-      "drawn": 7,
-      "lost": 3,
-      "points": 25,
-      "goalDifference": 6,
-      "crest": "https://crests.football-data.org/58.png"
     },
     {
       "position": 8,
