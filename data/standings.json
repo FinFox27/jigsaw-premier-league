@@ -4,7 +4,7 @@
   "preSeason": true,
   "finale": false,
   "gamesPlayed": 0,
-  "lastUpdated": "2026-12-26T18:10:17.591199+00:00",
+  "lastUpdated": "2026-12-26T21:54:31.283637+00:00",
   "standings": [
     {
       "position": 1,
@@ -19,6 +19,17 @@
     },
     {
       "position": 2,
+      "team": "Manchester City FC",
+      "played": 0,
+      "won": 10,
+      "drawn": 4,
+      "lost": 3,
+      "points": 34,
+      "goalDifference": 12,
+      "crest": "https://crests.football-data.org/65.png"
+    },
+    {
+      "position": 3,
       "team": "Brighton & Hove Albion FC",
       "played": 0,
       "won": 10,
@@ -27,17 +38,6 @@
       "points": 33,
       "goalDifference": 25,
       "crest": "https://crests.football-data.org/397.png"
-    },
-    {
-      "position": 3,
-      "team": "Manchester City FC",
-      "played": 0,
-      "won": 9,
-      "drawn": 4,
-      "lost": 3,
-      "points": 31,
-      "goalDifference": 11,
-      "crest": "https://crests.football-data.org/65.png"
     },
     {
       "position": 4,
@@ -100,9 +100,9 @@
       "played": 0,
       "won": 7,
       "drawn": 4,
-      "lost": 5,
+      "lost": 6,
       "points": 25,
-      "goalDifference": 4,
+      "goalDifference": 3,
       "crest": "https://crests.football-data.org/67.png"
     },
     {
