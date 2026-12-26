@@ -4,7 +4,7 @@
   "preSeason": true,
   "finale": false,
   "gamesPlayed": 0,
-  "lastUpdated": "2026-12-26T13:12:29.448440+00:00",
+  "lastUpdated": "2026-12-26T18:10:17.591199+00:00",
   "standings": [
     {
       "position": 1,
@@ -19,6 +19,17 @@
     },
     {
       "position": 2,
+      "team": "Brighton & Hove Albion FC",
+      "played": 0,
+      "won": 10,
+      "drawn": 3,
+      "lost": 4,
+      "points": 33,
+      "goalDifference": 25,
+      "crest": "https://crests.football-data.org/397.png"
+    },
+    {
+      "position": 3,
       "team": "Manchester City FC",
       "played": 0,
       "won": 9,
@@ -29,24 +40,13 @@
       "crest": "https://crests.football-data.org/65.png"
     },
     {
-      "position": 3,
-      "team": "Brighton & Hove Albion FC",
-      "played": 0,
-      "won": 9,
-      "drawn": 3,
-      "lost": 4,
-      "points": 30,
-      "goalDifference": 21,
-      "crest": "https://crests.football-data.org/397.png"
-    },
-    {
       "position": 4,
       "team": "Liverpool FC",
       "played": 0,
       "won": 8,
-      "drawn": 5,
+      "drawn": 6,
       "lost": 3,
-      "points": 29,
+      "points": 30,
       "goalDifference": 7,
       "crest": "https://crests.football-data.org/64.png"
     },
@@ -77,14 +77,25 @@
       "team": "Brentford FC",
       "played": 0,
       "won": 6,
-      "drawn": 7,
+      "drawn": 8,
       "lost": 3,
-      "points": 25,
+      "points": 26,
       "goalDifference": 12,
       "crest": "https://crests.football-data.org/402.png"
     },
     {
       "position": 8,
+      "team": "Hull City AFC",
+      "played": 0,
+      "won": 6,
+      "drawn": 7,
+      "lost": 4,
+      "points": 25,
+      "goalDifference": 6,
+      "crest": "https://crests.football-data.org/322.png"
+    },
+    {
+      "position": 9,
       "team": "Newcastle United FC",
       "played": 0,
       "won": 7,
@@ -93,17 +104,6 @@
       "points": 25,
       "goalDifference": 4,
       "crest": "https://crests.football-data.org/67.png"
-    },
-    {
-      "position": 9,
-      "team": "Hull City AFC",
-      "played": 0,
-      "won": 6,
-      "drawn": 6,
-      "lost": 4,
-      "points": 24,
-      "goalDifference": 6,
-      "crest": "https://crests.football-data.org/322.png"
     },
     {
       "position": 10,
@@ -118,25 +118,25 @@
     },
     {
       "position": 11,
+      "team": "Tottenham Hotspur FC",
+      "played": 0,
+      "won": 6,
+      "drawn": 5,
+      "lost": 6,
+      "points": 23,
+      "goalDifference": 1,
+      "crest": "https://crests.football-data.org/73.png"
+    },
+    {
+      "position": 12,
       "team": "AFC Bournemouth",
       "played": 0,
       "won": 6,
       "drawn": 5,
-      "lost": 5,
-      "points": 23,
-      "goalDifference": 0,
-      "crest": "https://crests.football-data.org/bournemouth.png"
-    },
-    {
-      "position": 12,
-      "team": "Tottenham Hotspur FC",
-      "played": 0,
-      "won": 5,
-      "drawn": 5,
       "lost": 6,
-      "points": 20,
-      "goalDifference": 0,
-      "crest": "https://crests.football-data.org/73.png"
+      "points": 23,
+      "goalDifference": -1,
+      "crest": "https://crests.football-data.org/bournemouth.png"
     },
     {
       "position": 13,
@@ -155,13 +155,24 @@
       "played": 0,
       "won": 4,
       "drawn": 6,
-      "lost": 6,
+      "lost": 7,
       "points": 18,
-      "goalDifference": -5,
+      "goalDifference": -7,
       "crest": "https://crests.football-data.org/62.png"
     },
     {
       "position": 15,
+      "team": "Sunderland AFC",
+      "played": 0,
+      "won": 4,
+      "drawn": 5,
+      "lost": 8,
+      "points": 17,
+      "goalDifference": -9,
+      "crest": "https://crests.football-data.org/71.png"
+    },
+    {
+      "position": 16,
       "team": "Coventry City FC",
       "played": 0,
       "won": 5,
@@ -172,29 +183,29 @@
       "crest": "https://crests.football-data.org/1076.png"
     },
     {
-      "position": 16,
-      "team": "Sunderland AFC",
-      "played": 0,
-      "won": 3,
-      "drawn": 5,
-      "lost": 8,
-      "points": 14,
-      "goalDifference": -11,
-      "crest": "https://crests.football-data.org/71.png"
-    },
-    {
       "position": 17,
       "team": "Fulham FC",
       "played": 0,
       "won": 2,
       "drawn": 7,
-      "lost": 7,
+      "lost": 8,
       "points": 13,
-      "goalDifference": -8,
+      "goalDifference": -12,
       "crest": "https://crests.football-data.org/63.png"
     },
     {
       "position": 18,
+      "team": "Ipswich Town FC",
+      "played": 0,
+      "won": 3,
+      "drawn": 4,
+      "lost": 10,
+      "points": 13,
+      "goalDifference": -17,
+      "crest": "https://crests.football-data.org/349.png"
+    },
+    {
+      "position": 19,
       "team": "Crystal Palace FC",
       "played": 0,
       "won": 3,
@@ -203,17 +214,6 @@
       "points": 12,
       "goalDifference": -16,
       "crest": "https://crests.football-data.org/354.png"
-    },
-    {
-      "position": 19,
-      "team": "Ipswich Town FC",
-      "played": 0,
-      "won": 3,
-      "drawn": 3,
-      "lost": 10,
-      "points": 12,
-      "goalDifference": -17,
-      "crest": "https://crests.football-data.org/349.png"
     },
     {
       "position": 20,
