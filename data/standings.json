@@ -4,7 +4,7 @@
   "preSeason": true,
   "finale": false,
   "gamesPlayed": 0,
-  "lastUpdated": "2026-12-30T22:09:49.891404+00:00",
+  "lastUpdated": "2026-12-31T02:46:06.707242+00:00",
   "standings": [
     {
       "position": 1,
@@ -47,7 +47,7 @@
       "drawn": 6,
       "lost": 3,
       "points": 33,
-      "goalDifference": 8,
+      "goalDifference": 10,
       "crest": "https://crests.football-data.org/64.png"
     },
     {
@@ -91,7 +91,7 @@
       "drawn": 7,
       "lost": 4,
       "points": 28,
-      "goalDifference": 7,
+      "goalDifference": 5,
       "crest": "https://crests.football-data.org/58.png"
     },
     {
